@@ -2,7 +2,11 @@
 
 **The Attention Router for AI Agents**
 
-> 42 agent actions. 2 needed me. Nerve knew which two.
+> **Hackathon demo target:** 42 agent actions. 2 needed me. Nerve knew which two.
+
+[What Nerve does](#what-nerve-does) · [Hackathon demo target](#hackathon-demo-target) · [Initial stack](#initial-stack)
+
+<br />
 
 ## Problem
 
@@ -11,6 +15,8 @@ voice, email, and other environments, the scarce resource becomes
 human attention.
 
 A founder should not become the message bus for every agent.
+
+<br />
 
 ## What Nerve Does
 
@@ -25,6 +31,8 @@ Nerve classifies agent events by the amount of human attention they require:
 Nerve then routes the decision to the most appropriate surface while
 routine work continues autonomously.
 
+<br />
+
 ## Core Idea
 
 **The conversation belongs to the work — not to the app.**
@@ -32,6 +40,8 @@ routine work continues autonomously.
 The user does not need to continually open an AI dashboard and reconstruct
 context. Nerve decides whether the human is needed, when to involve them,
 and how best to reach them.
+
+<br />
 
 ## Hackathon Demo Target
 
@@ -49,6 +59,8 @@ A solo founder launches a product while multiple agents work in parallel.
 > **2 needed me.**  
 > **Nerve knew which two.**
 
+<br />
+
 ## Initial Stack
 
 - OpenAI
@@ -58,6 +70,8 @@ A solo founder launches a product while multiple agents work in parallel.
 
 Additional technologies will be listed only if they are actually used
 in the final implementation.
+
+<br />
 
 ## Hackathon
 
